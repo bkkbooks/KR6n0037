@@ -1,0 +1,110 @@
+canonical_identifier: bkk:krp/KR6n0037/X/v1
+canonical_location: https://kanripo.org/bkk/KR6n0037/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 成唯識論義蘊
+  identifiers:
+    krp: KR6n0037
+    cbeta: X49n0814
+    cbeta_old_id: X49n0814
+    authorityid: CA0000468
+    json_key: X0814
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X49/X49n0814.xml
+    old_id: X49n0814
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0037_000-X.yaml, hash: 'sha256:883538118e8494a54b9ddee49ff5ac9703ffaf048a81ab02f1ffcda6aff6bfcf'}
+  - {seq: 1, filename: KR6n0037_001-X.yaml, hash: 'sha256:3ce606adab911059bdf4497e15f433ee5028dc9f2543e03d6779a00f984952ca'}
+  - {seq: 3, filename: KR6n0037_003-X.yaml, hash: 'sha256:29ce3a9a19f2616d11bb3f732f7f9196862db59c4ab915a0e62bf7ca4f47fdbe'}
+  - {seq: 4, filename: KR6n0037_004-X.yaml, hash: 'sha256:f16577b5bc3fab693bb0c267655df97e41715adf68fc381686ae1fbc8977075d'}
+  - {seq: 3, filename: KR6n0037_003-X.yaml, hash: 'sha256:d96f17b8174ad1843d636cc363245aecce1f4a8df49a555721888f9efabdea18'}
+  - {seq: 6, filename: KR6n0037_006-X.yaml, hash: 'sha256:c42a22fbc9b4e4e96e52caa46e0916a8e3966073965d9d47bc29f87fd332df84'}
+  - {seq: 7, filename: KR6n0037_007-X.yaml, hash: 'sha256:d3fe3cdd1dc93528034582ad9930a743dd289132a66793cc824f804e8130adcc'}
+  - {seq: 5, filename: KR6n0037_005-X.yaml, hash: 'sha256:915b91d42dadacaf7bc687775aa6aae04677ae4ca70cdff9d2dba6684fcd193d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0037_000-X.markers.yaml, hash: 'sha256:8fba3b028828cd0b474e5dd5f699b1ba25354830e9061f8066d61c38d112aca2'}
+  - {seq: 1, role: markers, filename: assets/KR6n0037_001-X.markers.yaml, hash: 'sha256:dd6340b1745ea2df4738838319c0374aac0934d706b669ab1df7fbf343b10582'}
+  - {seq: 3, role: markers, filename: assets/KR6n0037_003-X.markers.yaml, hash: 'sha256:3b51e8991035666d2fca7a6d71dfa51a93cb8e3d97875de3742bf4bbbf466b9e'}
+  - {seq: 4, role: markers, filename: assets/KR6n0037_004-X.markers.yaml, hash: 'sha256:1d24fbf0ebad8ecec3ca65ece47a466f620635af1a7626ecc14e1a84f0a92891'}
+  - {seq: 3, role: markers, filename: assets/KR6n0037_003-X.markers.yaml, hash: 'sha256:3b51e8991035666d2fca7a6d71dfa51a93cb8e3d97875de3742bf4bbbf466b9e'}
+  - {seq: 6, role: markers, filename: assets/KR6n0037_006-X.markers.yaml, hash: 'sha256:415bdd0769b75e0626a77800b36984919588ce8533dd026a158a115db7e5f2da'}
+  - {seq: 7, role: markers, filename: assets/KR6n0037_007-X.markers.yaml, hash: 'sha256:c6f52e2d2f8a65f41fd79f719e0c871a7120c273d6dd17a08395ae75a439fb5e'}
+  - {seq: 5, role: markers, filename: assets/KR6n0037_005-X.markers.yaml, hash: 'sha256:79a8b20122bfa26febf78236879711913cfdc83fe414538706435acc51a8bf74'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0037_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 28323
+  label: 成唯識論義蘊卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0037_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 12472
+  label: 成唯識論義蘊卷第二本
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0037_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 10485
+  label: 成唯識論義蘊卷第二末
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0037_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 15531
+  label: 成唯識論義蘊卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0037_X_4a-juan-start
+    span:
+    - body
+    - 0
+    - 25514
+  label: 成唯識論義蘊卷第四本
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0037_X_4b-juan-start
+    span:
+    - body
+    - 0
+    - 13115
+  label: 成唯識論義蘊卷第四末
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0037_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 20096
+  label: 成唯識論義蘊卷第五
+  type: juan
+  level: 1
+hash: sha256:1bc1f5c5ca6070a00307a076ee08911f84384e73a005470ad9be50c163b1bd63
